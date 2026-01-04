@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap');
+
+/* Landing Page Button Style */
+.deeptube-summary-btn {
+    background: #1a8917 !important;
+    /* Force green to be visible */
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 2px 8px !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    margin-right: 8px !important;
+    margin-bottom: 4px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    font-family: 'Inter', sans-serif !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+    z-index: 10 !important;
+    height: 20px !important;
+    white-space: nowrap !important;
+    vertical-align: middle !important;
+}
+
+.deeptube-summary-btn:hover {
+    background: #156d12 !important;
+    transform: scale(1.05);
+}
+
+/* Ensure the title doesn't crowd out the button */
+ytd-rich-grid-media h3,
+#video-title-link,
+#video-title {
+    display: block !important;
+}
+
+/* Modal Overlay */
+.deeptube-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2147483647 !important;
+    /* Max Z-index */
+    backdrop-filter: blur(4px);
+}
+
+.deeptube-modal {
+    background: #ffffff;
+    width: 750px;
+    max-width: 95vw;
+    max-height: 85vh;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3);
+    animation: deeptube-fadein 0.3s ease;
+}
+
+@keyframes deeptube-fadein {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.deeptube-modal-header {
+    padding: 24px 32px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.deeptube-modal-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+.deeptube-close-btn {
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #999;
+}
+
+.deeptube-modal-content {
+    padding: 40px;
+    overflow-y: auto;
+    font-family: 'Merriweather', serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+}
+
+.deeptube-modal-content a {
+    color: #1a8917;
+    text-decoration: underline;
+}
+
+.deeptube-markdown-body h1 {
+    font-size: 32px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 12px;
+}
+
+.deeptube-markdown-body blockquote {
+    border-left: 4px solid #1a8917;
+    padding-left: 20px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Setup Required Guide Styling */
+.deeptube-setup-guide {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.deeptube-setup-guide h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 16px;
+    color: #1a1a1a;
+}
+
+.deeptube-setup-guide p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.deeptube-setup-guide a {
+    color: #1a8917;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.deeptube-retry-btn {
+    background: #1a8917;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(26, 137, 23, 0.2);
+}
+
+.deeptube-retry-btn:hover {
+    background: #156d12;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(26, 137, 23, 0.3);
+}
+
+.deeptube-error {
+    background: #fff5f5;
+    color: #c53030;
+    padding: 16px;
+    border-radius: 8px;
+    border-left: 4px solid #c53030;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+}
